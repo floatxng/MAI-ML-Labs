@@ -1,0 +1,117 @@
+{
+  "lab": 1,
+  "algorithm": "KNN",
+  "clf": {
+    "sklearn_baseline": {
+      "accuracy": 0.6666666666666666,
+      "precision": 0.6916666666666667,
+      "recall": 0.6747967479674797,
+      "f1": 0.6831275720164609,
+      "roc_auc": 0.7272658837699487,
+      "fit_time_s": 0.0035341249968041666,
+      "predict_time_s": 0.02067308299592696
+    },
+    "sklearn_improved": {
+      "accuracy": 0.7012987012987013,
+      "precision": 0.7647058823529411,
+      "recall": 0.6341463414634146,
+      "f1": 0.6933333333333334,
+      "roc_auc": 0.7242547425474255,
+      "fit_time_s": 0.0049734579952200875,
+      "predict_time_s": 0.004196957997919526
+    },
+    "accepted": [
+      "prep: log",
+      "prep: fe",
+      "model: weights='distance'",
+      "model: k=15"
+    ],
+    "best_params": {
+      "n_neighbors": 41,
+      "p": 2,
+      "weights": "distance"
+    },
+    "cv_best": 0.7610654265095615,
+    "improved_cfg": {
+      "prep": {
+        "log": true,
+        "fe": true
+      },
+      "model": {
+        "weights": "distance",
+        "n_neighbors": 41,
+        "p": 2
+      }
+    },
+    "own_baseline": {
+      "accuracy": 0.6666666666666666,
+      "precision": 0.6916666666666667,
+      "recall": 0.6747967479674797,
+      "f1": 0.6831275720164609,
+      "roc_auc": 0.7272658837699487,
+      "fit_time_s": 0.0030403330019908026,
+      "predict_time_s": 0.002681833997485228
+    },
+    "own_improved": {
+      "accuracy": 0.7012987012987013,
+      "precision": 0.7647058823529411,
+      "recall": 0.6341463414634146,
+      "f1": 0.6933333333333334,
+      "roc_auc": 0.7242547425474255,
+      "fit_time_s": 0.004082040999492165,
+      "predict_time_s": 0.003559040997060947
+    }
+  },
+  "reg": {
+    "sklearn_baseline": {
+      "mae": 0.2211274509803924,
+      "rmse": 0.2927799481508522,
+      "r2": 0.5722100451254767,
+      "fit_time_s": 0.00551758299843641,
+      "predict_time_s": 0.0025266249940614216
+    },
+    "sklearn_improved": {
+      "mae": 0.19594771241830009,
+      "rmse": 0.25952067430583703,
+      "r2": 0.6638819422542614,
+      "fit_time_s": 0.006587000003491994,
+      "predict_time_s": 0.003924999997252598
+    },
+    "accepted": [
+      "prep: scale",
+      "prep: fe",
+      "model: k=15"
+    ],
+    "best_params": {
+      "n_neighbors": 15,
+      "p": 1,
+      "weights": "uniform"
+    },
+    "cv_best": -0.20550798044790258,
+    "improved_cfg": {
+      "prep": {
+        "scale": true,
+        "fe": true
+      },
+      "model": {
+        "n_neighbors": 15,
+        "p": 1,
+        "weights": "uniform"
+      }
+    },
+    "own_baseline": {
+      "mae": 0.22112745098039246,
+      "rmse": 0.2927799481508522,
+      "r2": 0.5722100451254768,
+      "fit_time_s": 0.0051592500021797605,
+      "predict_time_s": 0.0029356669983826578
+    },
+    "own_improved": {
+      "mae": 0.1959477124182999,
+      "rmse": 0.25952067430583714,
+      "r2": 0.6638819422542611,
+      "fit_time_s": 0.0067184590006945655,
+      "predict_time_s": 0.02002116700168699
+    }
+  }
+}

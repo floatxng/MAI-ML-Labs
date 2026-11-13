@@ -1,0 +1,118 @@
+{
+  "lab": 4,
+  "algorithm": "Случайный лес",
+  "clf": {
+    "sklearn_baseline": {
+      "accuracy": 0.6536796536796536,
+      "precision": 0.6837606837606838,
+      "recall": 0.6504065040650406,
+      "f1": 0.6666666666666666,
+      "roc_auc": 0.7315567600120445,
+      "fit_time_s": 0.06807045800087508,
+      "predict_time_s": 0.01563700000406243
+    },
+    "sklearn_improved": {
+      "accuracy": 0.7056277056277056,
+      "precision": 0.7477477477477478,
+      "recall": 0.6747967479674797,
+      "f1": 0.7094017094017094,
+      "roc_auc": 0.7722824450466728,
+      "fit_time_s": 0.17285829199681757,
+      "predict_time_s": 0.028963083001144696
+    },
+    "accepted": [
+      "prep: fe",
+      "model: min_samples_leaf=3",
+      "model: max_features=0.5"
+    ],
+    "best_params": {
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 5,
+      "n_estimators": 300
+    },
+    "cv_best": 0.7711060300243412,
+    "improved_cfg": {
+      "prep": {
+        "fe": true
+      },
+      "model": {
+        "n_estimators": 300,
+        "max_features": 0.5,
+        "min_samples_leaf": 5,
+        "max_depth": 8
+      }
+    },
+    "own_baseline": {
+      "accuracy": 0.6926406926406926,
+      "precision": 0.7241379310344828,
+      "recall": 0.6829268292682927,
+      "f1": 0.702928870292887,
+      "roc_auc": 0.748757904245709,
+      "fit_time_s": 0.42509129099926213,
+      "predict_time_s": 0.010824290999153163
+    },
+    "own_improved": {
+      "accuracy": 0.7056277056277056,
+      "precision": 0.7433628318584071,
+      "recall": 0.6829268292682927,
+      "f1": 0.711864406779661,
+      "roc_auc": 0.7745408009635653,
+      "fit_time_s": 0.993552792002447,
+      "predict_time_s": 0.016806709005322773
+    }
+  },
+  "reg": {
+    "sklearn_baseline": {
+      "mae": 0.19014705882352917,
+      "rmse": 0.24565635869772928,
+      "r2": 0.6988353849456226,
+      "fit_time_s": 0.09665141699952073,
+      "predict_time_s": 0.015809165997779928
+    },
+    "sklearn_improved": {
+      "mae": 0.18572918821261275,
+      "rmse": 0.2385223320636775,
+      "r2": 0.7160734423077366,
+      "fit_time_s": 0.20536629200069,
+      "predict_time_s": 0.02897549999761395
+    },
+    "accepted": [
+      "prep: onehot",
+      "model: max_features=0.5",
+      "model: min_samples_leaf=3"
+    ],
+    "best_params": {
+      "max_depth": null,
+      "max_features": 0.8,
+      "min_samples_leaf": 3,
+      "n_estimators": 300
+    },
+    "cv_best": -0.19184777029112093,
+    "improved_cfg": {
+      "prep": {
+        "onehot": true
+      },
+      "model": {
+        "n_estimators": 300,
+        "max_features": 0.8,
+        "min_samples_leaf": 3,
+        "max_depth": null
+      }
+    },
+    "own_baseline": {
+      "mae": 0.18817892156862748,
+      "rmse": 0.24394297037241813,
+      "r2": 0.7030218217597572,
+      "fit_time_s": 2.5683040830044774,
+      "predict_time_s": 0.01317979199666297
+    },
+    "own_improved": {
+      "mae": 0.18497630427170875,
+      "rmse": 0.23864196191764916,
+      "r2": 0.7157885665888419,
+      "fit_time_s": 3.241525040997658,
+      "predict_time_s": 0.029949999996460974
+    }
+  }
+}

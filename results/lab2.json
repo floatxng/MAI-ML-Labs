@@ -1,0 +1,109 @@
+{
+  "lab": 2,
+  "algorithm": "Линейные модели",
+  "clf": {
+    "sklearn_baseline": {
+      "accuracy": 0.7445887445887446,
+      "precision": 0.8018867924528302,
+      "recall": 0.6910569105691057,
+      "f1": 0.74235807860262,
+      "roc_auc": 0.8322041553748871,
+      "fit_time_s": 0.05426183300005505,
+      "predict_time_s": 0.000999957999738399
+    },
+    "sklearn_improved": {
+      "accuracy": 0.7316017316017316,
+      "precision": 0.7798165137614679,
+      "recall": 0.6910569105691057,
+      "f1": 0.7327586206896551,
+      "roc_auc": 0.8259560373381511,
+      "fit_time_s": 0.09725645800062921,
+      "predict_time_s": 0.0023107500019250438
+    },
+    "accepted": [
+      "prep: log",
+      "prep: fe",
+      "model: class_weight='balanced'"
+    ],
+    "best_params": {
+      "C": 30,
+      "class_weight": null
+    },
+    "cv_best": 0.834670774203414,
+    "improved_cfg": {
+      "prep": {
+        "log": true,
+        "fe": true
+      },
+      "model": {
+        "class_weight": null,
+        "C": 30
+      }
+    },
+    "own_baseline": {
+      "accuracy": 0.7445887445887446,
+      "precision": 0.8018867924528302,
+      "recall": 0.6910569105691057,
+      "f1": 0.74235807860262,
+      "roc_auc": 0.8324299909665764,
+      "fit_time_s": 0.00381691700022202,
+      "predict_time_s": 0.000862458000483457
+    },
+    "own_improved": {
+      "accuracy": 0.7316017316017316,
+      "precision": 0.7798165137614679,
+      "recall": 0.6910569105691057,
+      "f1": 0.7327586206896551,
+      "roc_auc": 0.8263324299909666,
+      "fit_time_s": 0.004726917002699338,
+      "predict_time_s": 0.0016386250063078478
+    }
+  },
+  "reg": {
+    "sklearn_baseline": {
+      "mae": 0.2143436944215093,
+      "rmse": 0.2618110391188624,
+      "r2": 0.6579230335604502,
+      "fit_time_s": 0.005666667006153148,
+      "predict_time_s": 0.0015035830001579598
+    },
+    "sklearn_improved": {
+      "mae": 0.2127218176551801,
+      "rmse": 0.25906113851674645,
+      "r2": 0.6650712234313231,
+      "fit_time_s": 0.007298875003471039,
+      "predict_time_s": 0.002078207995509729
+    },
+    "accepted": [
+      "prep: fe",
+      "model: Ridge, alpha=1",
+      "model: Ridge, alpha=10"
+    ],
+    "best_params": {
+      "alpha": 10
+    },
+    "cv_best": -0.2020449379059258,
+    "improved_cfg": {
+      "prep": {
+        "fe": true
+      },
+      "model": {
+        "alpha": 10
+      }
+    },
+    "own_baseline": {
+      "mae": 0.2143436944215093,
+      "rmse": 0.2618110391188624,
+      "r2": 0.6579230335604502,
+      "fit_time_s": 0.005571458001213614,
+      "predict_time_s": 0.0014523339996230789
+    },
+    "own_improved": {
+      "mae": 0.21272181765517978,
+      "rmse": 0.2590611385167463,
+      "r2": 0.6650712234313234,
+      "fit_time_s": 0.00635441600024933,
+      "predict_time_s": 0.002195708999352064
+    }
+  }
+}
