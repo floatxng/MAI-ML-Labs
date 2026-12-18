@@ -1,0 +1,145 @@
+{
+ "1": {
+  "algorithm": "KNN",
+  "retina": {
+   "kept": [
+    "log1p экссудатов"
+   ],
+   "params": {
+    "n_neighbors": 10,
+    "p": 1,
+    "weights": "uniform"
+   },
+   "cv_best": 0.745161708929825
+  },
+  "thermo": {
+   "kept": [
+    "QuantileTransformer",
+    "манхэттен"
+   ],
+   "params": {
+    "p": 1,
+    "n_neighbors": 10,
+    "weights": "uniform"
+   },
+   "cv_best": 0.2059575163398692
+  }
+ },
+ "2": {
+  "algorithm": "Линейные модели",
+  "retina": {
+   "kept": [
+    "профиль экссудатов",
+    "профиль микроаневризм"
+   ],
+   "params": {
+    "C": 92.20104595326033,
+    "class_weight": "balanced"
+   },
+   "cv_best": 0.8415753865029227
+  },
+  "thermo": {
+   "kept": [
+    "Lasso α=0.005",
+    "зоны минус воздух"
+   ],
+   "params": {
+    "alpha": 0.0019649175393137955,
+    "l1_ratio": 1.0
+   },
+   "cv_best": 0.20169264922088886
+  }
+ },
+ "3": {
+  "algorithm": "Решающее дерево",
+  "retina": {
+   "kept": [
+    "min_samples_leaf=15"
+   ],
+   "params": {
+    "min_samples_leaf": 42,
+    "criterion": "gini",
+    "max_depth": 10,
+    "min_impurity_decrease": 0.002
+   },
+   "cv_best": 0.7010269387080981
+  },
+  "thermo": {
+   "kept": [
+    "max_depth=6",
+    "min_impurity_decrease=0.0005"
+   ],
+   "params": {
+    "max_depth": null,
+    "min_impurity_decrease": 0.001,
+    "min_samples_leaf": 14
+   },
+   "cv_best": 0.19991341807057936
+  }
+ },
+ "4": {
+  "algorithm": "Случайный лес",
+  "retina": {
+   "kept": [
+    "профиль микроаневризм",
+    "убрать quality",
+    "min_samples_leaf=5"
+   ],
+   "params": {
+    "min_samples_leaf": 7,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_samples": 0.6,
+    "n_estimators": 400
+   },
+   "cv_best": 0.7911801832091686
+  },
+  "thermo": {
+   "kept": [],
+   "params": {
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_samples": 0.6,
+    "min_samples_leaf": 3,
+    "n_estimators": 200
+   },
+   "cv_best": 0.18583426496796665
+  }
+ },
+ "5": {
+  "algorithm": "Градиентный бустинг",
+  "retina": {
+   "kept": [
+    "профиль микроаневризм",
+    "min_samples_leaf=20",
+    "subsample=0.8"
+   ],
+   "params": {
+    "min_samples_leaf": 34,
+    "subsample": 0.6,
+    "learning_rate": 0.0530187417785173,
+    "max_depth": 4,
+    "max_features": 0.5,
+    "n_estimators": 316
+   },
+   "cv_best": 0.8000106174019217
+  },
+  "thermo": {
+   "kept": [
+    "агрегаты по зонам",
+    "huber",
+    "возраст числом"
+   ],
+   "params": {
+    "loss": "huber",
+    "learning_rate": 0.043121438933915526,
+    "max_depth": 3,
+    "max_features": 0.5,
+    "min_samples_leaf": 4,
+    "n_estimators": 300,
+    "subsample": 0.6
+   },
+   "cv_best": 0.18483436877059123
+  }
+ }
+}
